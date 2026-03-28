@@ -1,0 +1,187 @@
+.header{
+    background-color:black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+.header a{
+    text-decoration: none;
+    color: grey;
+}
+.header .left{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.header .left span{
+    color: orange;
+}
+.header .right{
+     display: flex;
+     align-items: center;
+     gap: 50px;
+}
+.right span{
+    background-color: skyblue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+.head  {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.head span{
+    background-color: rgb(133, 190, 151);
+    color: white;
+    border: 1px solid none;
+    border-radius: 5px;
+    padding: 5px;
+}
+.head p{
+    margin-left: auto;
+    color: rgba(165, 42, 42, 0.614);
+    background-color: rgba(255, 255, 0, 0.571);
+    border: 1px solid none;
+    border-radius: 5px;
+    padding: 5px;
+}
+.top{
+    width: 700px;
+    margin: 5px auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    gap: 20px;
+}
+.top a{
+    color: black;
+    border: 1px solid black;
+}
+.body{
+    width: 700px;
+    margin: 5px auto;
+    background-color: white;
+    padding: 20px 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.body p , .body ul , .body span{
+    font-size: 15px;
+    color: grey;
+}
+.content {
+    align-items: center;
+    border: 1px solid black;
+    display: flex;
+    position: sticky;
+    background-color: white;
+    top: 0px;
+}
+.line {
+    width: 40px;
+    height: 2px;
+    background-color: #ccc;
+}
+.circle{
+    border: 1px solid none;
+    background-color:grey;
+    padding: 10px;
+    border-radius: 100%;
+}
+.button{
+    background-color: purple;
+    border-radius: 10px;
+    color: white;
+    border: none;
+}
+img{
+    width: 700px;
+    height: 500px;
+}
+.down {
+    text-align: center;
+    background-color: #f8f9fb;
+}
+.down h1 {
+    margin-bottom: 20px;
+}
+.down p {
+    color: #555;
+}
+.down a {
+    color: black;
+    text-decoration: underline;
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 60px;
+}
+.card {
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+}
+.card a {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 12px;
+    text-decoration: none;
+    color:white;
+    font-weight: 500;
+    line-height: 1.4;
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 70px
+}
+.foot-head{
+    text-align: center;
+    word-spacing: 10px;
+}
+.foot{
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+    margin-left: 60px;
+    margin-right:30px;
+}
+.foot .left span{
+    background-color: skyblue;
+    color: white;
+    border-radius: 5px;
+}
+.foot p{
+    font-size: 15px;
+}
+.btn{
+    background-color: grey;
+    color: white;
+    border: none;
+    margin-top: 40px;
+    padding: 5px;
+}
+.footer ul{
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+}
+h2{
+    color: skyblue;
+}
+
